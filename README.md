@@ -150,7 +150,7 @@ Main menu:
 
 Import datasets → datasets/students.csv, etc.
 
-Enroll students, record grades, print transcript.
+Enroll students,roll no., record grades, print transcript.
 
 Export & run backup (timestamped folder).
 
