@@ -1,0 +1,82 @@
+PROJECT REPORT
+CAMPUS COURSE & RECORDS MANAGER (CCRM)
+
+1. INTRODUCTION
+   The Campus Course & Records Manager (CCRM) is a Java SE console-based application developed to efficiently manage academic records in a campus environment. The system enables handling of student data, course information, enrollments, grading, and reporting. It is designed using modular architecture and demonstrates real-world application of Java programming concepts. 
+
+2. OBJECTIVES
+
+* To develop a robust academic management system using Java
+* To implement Object-Oriented Programming principles effectively
+* To demonstrate advanced Java concepts such as Streams, NIO, and design patterns
+* To create a scalable and maintainable application
+
+3. FEATURES
+
+* Student Management: Add, update, list, and deactivate students
+* Course Management: Manage courses with search and filtering
+* Enrollment & Grading: Enroll students, enforce credit limits, and calculate GPA
+* Transcript Generation: Generate transcripts with grades
+* File Handling: Import/export CSV files and backup system
+* Reporting: GPA distribution, top performers, and course analytics 
+
+4. SYSTEM ARCHITECTURE
+   The project follows a layered architecture:
+
+* CLI Layer: Handles user interaction through menu-driven interface
+* Domain Layer: Contains core entities such as Student, Course, and Enrollment
+* Service Layer: Implements business logic
+* IO Layer: Handles file operations (CSV import/export)
+* Utility Layer: Provides helper functions such as validation and recursion
+* Configuration Layer: Implements Singleton pattern for application settings 
+
+5. TECHNOLOGIES USED
+
+* Programming Language: Java
+* Concepts: OOP, Collections Framework, Streams API
+* File Handling: CSV processing, NIO.2 APIs
+* Design Patterns: Singleton, Builder
+* Version Control: Git and GitHub
+
+6. IMPLEMENTATION DETAILS
+   The application uses OOP principles such as encapsulation, inheritance, abstraction, and polymorphism.
+
+* Encapsulation is implemented using private fields with getters/setters
+* Inheritance is demonstrated through Person → Student/Instructor hierarchy
+* Polymorphism is used via method overriding and service interfaces
+* Builder pattern is used for object creation
+* Singleton pattern ensures a single configuration instance
+
+Advanced features include:
+
+* Exception handling with custom exceptions
+* Lambda expressions and functional interfaces
+* Streams API for filtering and aggregation
+* Recursion for computing backup directory size 
+
+7. DATASETS
+   The system uses CSV files to store and process data:
+
+* students.csv
+* courses.csv
+* instructors.csv
+* enrollments.csv
+
+8. RESULTS
+   The application successfully manages academic records and provides efficient data processing. It generates accurate reports such as GPA distribution and student transcripts.
+
+9. CONCLUSION
+   The CCRM project demonstrates a strong understanding of Java programming and software design principles. It provides a scalable solution for managing academic systems and serves as a foundation for future enhancements.
+
+10. FUTURE ENHANCEMENTS
+
+* Integration with database systems (MySQL/PostgreSQL)
+* Development of GUI using JavaFX or Swing
+* Web-based version using Spring Boot
+* Authentication and role-based access control
+
+11. REFERENCES
+
+* Official Java Documentation
+* GitHub Repository
+* Java SE APIs and Tutorials
